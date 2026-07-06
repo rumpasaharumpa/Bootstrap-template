@@ -1,0 +1,19 @@
+/* all commmon css start */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a,a:hover{
+    text-decoration: none;
+}
+h1,h2,h3,h4,h5,h6,p{
+    margin: 0;
+    padding: 0;
+    line-height: o.8;
+}
+/* all commmon css end */
+/* all header part style start */
+/* all header part style end */
+/* all banner part style start */
+/* all banner part style end */
